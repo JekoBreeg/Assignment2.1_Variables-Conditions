@@ -1,0 +1,10 @@
+C:\Users\benja\OneDrive\Desktop\C# Class\FantasyCharacterCreator\FantasyCharacterCreator\bin\Debug\FantasyCharacterCreator.exe.config
+C:\Users\benja\OneDrive\Desktop\C# Class\FantasyCharacterCreator\FantasyCharacterCreator\bin\Debug\FantasyCharacterCreator.exe
+C:\Users\benja\OneDrive\Desktop\C# Class\FantasyCharacterCreator\FantasyCharacterCreator\bin\Debug\FantasyCharacterCreator.pdb
+C:\Users\benja\OneDrive\Desktop\C# Class\FantasyCharacterCreator\FantasyCharacterCreator\obj\Debug\FantasyCharacterCreator.csproj.AssemblyReference.cache
+C:\Users\benja\OneDrive\Desktop\C# Class\FantasyCharacterCreator\FantasyCharacterCreator\obj\Debug\FantasyCharacterCreator.FantasyCharacterCreator.resources
+C:\Users\benja\OneDrive\Desktop\C# Class\FantasyCharacterCreator\FantasyCharacterCreator\obj\Debug\FantasyCharacterCreator.Properties.Resources.resources
+C:\Users\benja\OneDrive\Desktop\C# Class\FantasyCharacterCreator\FantasyCharacterCreator\obj\Debug\FantasyCharacterCreator.csproj.GenerateResource.cache
+C:\Users\benja\OneDrive\Desktop\C# Class\FantasyCharacterCreator\FantasyCharacterCreator\obj\Debug\FantasyCharacterCreator.csproj.CoreCompileInputs.cache
+C:\Users\benja\OneDrive\Desktop\C# Class\FantasyCharacterCreator\FantasyCharacterCreator\obj\Debug\FantasyCharacterCreator.exe
+C:\Users\benja\OneDrive\Desktop\C# Class\FantasyCharacterCreator\FantasyCharacterCreator\obj\Debug\FantasyCharacterCreator.pdb
